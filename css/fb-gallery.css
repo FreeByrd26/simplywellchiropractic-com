@@ -1,0 +1,6 @@
+/* fb-gallery.css — carousel Gallery widgets expanded by build_site.py (see vendor/js/fb-gallery.js) */
+.fb-carousel-track{display:flex;flex-wrap:nowrap;gap:2px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;width:100%;float:left}
+.fb-carousel-track::-webkit-scrollbar{display:none}
+.fb-carousel-track>.widget-gallery-image-item{flex:0 0 auto;float:none!important;margin:0!important;scroll-snap-align:start}
+.widget.gallery .fb-carousel-wrap{position:relative;width:100%;float:left}
+.widget.gallery .fb-carousel-wrap>.tos-prev,.widget.gallery .fb-carousel-wrap>.tos-next{cursor:pointer}
